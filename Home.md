@@ -31,7 +31,7 @@ Update: [Update Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/
 Test data object: [boogy_update.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/boogy_update.json)
 
 
-Delete: [Delete Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/delete_shop.sh)
+Delete: [Delete Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/delete_shop.sh)  
 Test data Object: [metro_delete.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/metro_delete.json)
 
 ###\**User Service**
