@@ -16,7 +16,8 @@ Athena Castillo
 Zach Wingo
 
 ##Coffee Finder 360 Application
-https://www.pivotaltracker.com/n/projects/1959729
+[Users Deployment Link](https://safe-sea-61961.herokuapp.com/tcss360/users)
+
 
 ##Available Service Endpoints
 ###\**User Service**
@@ -42,7 +43,8 @@ Test data Object:
 
 ##Pivotal Tracker Project Management
 
-Link goes here
+https://www.pivotaltracker.com/n/projects/1959729
+
 
 ##Showcase Feature Description
 Will be revealed at a later date.
