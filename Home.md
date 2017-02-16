@@ -13,7 +13,7 @@ Athena Castillo
 Zach
 
 ##Coffee Finder 360 Application
-insert Heroku deployment link here
+https://www.pivotaltracker.com/n/projects/1959729
 
 ##Available Service Endpoints
 ###\**User Service**
@@ -22,12 +22,15 @@ Create:
 Test data object:
 
 
+
 Read:
+
 
 
 Update:
 
 Test data object:
+
 
 
 Delete:
