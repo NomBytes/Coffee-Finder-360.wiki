@@ -22,13 +22,17 @@ Zach Wingo
 ##Available Service Endpoints
 ###\**Shops Service**
 
-Create:  
-Test data object: 
+Create: [Create Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/create_shop.sh)    
+Test data object: [metro.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/metro.json)
 
 Read:
 
-Update:
-Test data object:
+Update: [Update Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/boogy_update.json)  
+Test data object: [boogy_update.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/boogy_update.json)
+
+
+Delete:  
+Test data Object: 
 
 ###\**User Service**
 
