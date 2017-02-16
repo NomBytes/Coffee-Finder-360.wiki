@@ -17,12 +17,14 @@ Zach Wingo
 
 ##Coffee Finder 360 Application
 [Users Deployment Link](https://safe-sea-61961.herokuapp.com/tcss360/users)
+[Shops Deployment Link](https://safe-sea-61961.herokuapp.com/tcss360/shops)
 
 
 ##Available Service Endpoints
 ###\**User Service**
 
 Create:[Create Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/create_user.sh)
+
 Test data object:[mark.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/mark.json)
 
 
