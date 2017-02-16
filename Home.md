@@ -22,8 +22,8 @@ Zach Wingo
 ##Available Service Endpoints
 ###\**User Service**
 
-Create:
-Test data object:
+Create:[Create Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/create_user.sh)
+Test data object:[mark.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/mark.json)
 
 
 
