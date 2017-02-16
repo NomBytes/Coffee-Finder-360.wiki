@@ -10,7 +10,7 @@ Clayton Blair
 
 Athena Castillo
 
-Zach
+Zach Wingo
 
 ##Coffee Finder 360 Application
 https://www.pivotaltracker.com/n/projects/1959729
