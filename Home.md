@@ -30,17 +30,15 @@ Test data object: [mark.json](https://github.com/NomBytes/Coffee-Finder-360/blob
 
 Read: [Read Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/get_users.sh)
 
+ 
+
+Update: [Update Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/update_user.sh)  
+Test data object:[fred_update.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/fred_update.json)
 
 
-Update:
 
-Test data object:
-
-
-
-Delete:
-
-Test data Object:
+Delete:[Delete Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/delete_user.sh)  
+Test data Object: [fred_delete.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/fred_delete.json)
 
 ##Pivotal Tracker Project Management
 
