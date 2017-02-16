@@ -16,25 +16,31 @@ Athena Castillo
 Zach Wingo
 
 ##Coffee Finder 360 Application
-[Users Deployment Link](https://safe-sea-61961.herokuapp.com/tcss360/users)
+[Users Deployment Link](https://safe-sea-61961.herokuapp.com/tcss360/users)  
 [Shops Deployment Link](https://safe-sea-61961.herokuapp.com/tcss360/shops)
 
-
 ##Available Service Endpoints
+###\**Shops Service**
+
+Create:  
+Test data object: 
+
+Read:
+
+Update:
+Test data object:
+
 ###\**User Service**
 
 Create: [Create Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/create_user.sh)  
 Test data object: [mark.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/mark.json)
 
 
-
 Read: [Read Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/get_users.sh)
 
- 
 
 Update: [Update Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/update_user.sh)  
-Test data object:[fred_update.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/fred_update.json)
-
+Test data object: [fred_update.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/fred_update.json)
 
 
 Delete:[Delete Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/delete_user.sh)  
