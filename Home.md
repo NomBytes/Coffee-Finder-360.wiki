@@ -56,7 +56,7 @@ https://www.pivotaltracker.com/n/projects/1959729
 
 
 ##Showcase Feature Description
-Will be revealed at a later date.
+Search by latitude and longitude.
 
 
 
