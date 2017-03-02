@@ -17,7 +17,8 @@ Zach Wingo
 
 ##Coffee Finder 360 Application
 [Users Deployment Link](https://safe-sea-61961.herokuapp.com/tcss360/users)  
-[Shops Deployment Link](https://safe-sea-61961.herokuapp.com/tcss360/shops)
+[Shops Deployment Link](https://safe-sea-61961.herokuapp.com/tcss360/shops)  
+[Reviews Deployment Link](https://safe-sea-61961.herokuapp.com/tcss360/reviews)
 
 ##Available Service Endpoints
 ###\**Shops Service**
@@ -25,9 +26,7 @@ Zach Wingo
 Create: [Create Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/create_shop.sh)    
 Test data object: [metro.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/metro.json)
 
-Read:
-
-Update: [Update Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/boogy_update.json)  
+Update: [Update Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/update_shop.sh)  
 Test data object: [boogy_update.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/boogy_update.json)
 
 
@@ -49,6 +48,18 @@ Test data object: [fred_update.json](https://github.com/NomBytes/Coffee-Finder-3
 
 Delete:[Delete Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/delete_user.sh)  
 Test data Object: [fred_delete.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/fred_delete.json)
+
+
+###\**Review Service**
+Create: [Create Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/create_review.sh)    
+Test data object: [metro.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/review_ex.json)
+
+Update: [Update Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/update_review.sh)  
+Test data object: [boogy_update.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/review_ex_update.json)
+
+
+Delete: [IN Progress]
+
 
 ##Pivotal Tracker Project Management
 
