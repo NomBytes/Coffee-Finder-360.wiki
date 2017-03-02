@@ -69,6 +69,22 @@ https://www.pivotaltracker.com/n/projects/1959729
 ##Showcase Feature Description
 The user will have the ability to not only search by name and several different variations on location, but they will also be able to search by latitude and longitude.
 
+##Public API
+Status: Not Started
+Definition: A public API used to retrieve coffee shop data.
+Endpoint: /api/shops
+Format:JSON
+{
+ name: string
+ city: string
+ state: string
+ zip: long
+ phone: long
+ openTime: int (0-2400)
+ closeTime: int (0-2400)
+ description: string
+}
+
 
 ##Meeting Minutes
 ##First meeting
