@@ -102,24 +102,35 @@ Format:JSON
 
 ##Meeting Minutes
 ##First meeting
-2 hours- went over phase 1 requirements, set up Pivotal Tracker, divided subtasks to different group members. 
+2 hours- went over phase 1 requirements, set up Pivotal Tracker, divided subtasks to different group members.
+ 
 Set up some different tasks on Pivotal Tracker. 
+
 Set up a Google Doc 
 
 ##Second Meeting
 2 hours- continued working on phase 1, added more tasks to Pivotal Tracker, went over existing code.
+
 Divided remaining subtasks.
+
 Finished up phase 1.
 
 ##Third Meeting
 3 hours- made UML diagram for tasks. 
+
 Decided on remaining tasks and who would accomplish them.
+
 Added showcase feature
+
 Updated Pivotal Tracker with progress
+
 Went over how to use different services
+
 Split Model class
 
 ##Fourth Meeting
 3 hours- Finished api and html pages
+
 Functionality of CRUD Operations complete on User, Shop, and Review Classes in pages
+
 Tested CRUD operations in all 3 classes
