@@ -26,7 +26,7 @@ Zach Wingo
 Create: [Create Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/create_shop.sh)    
 Test data object: [metro.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/metro.json)
 
-Update: [Update Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/update_shop.sh)  
+Update: [Update Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/update_shop.sh)   
 Test data object: [boogy_update.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/boogy_update.json)
 
 
