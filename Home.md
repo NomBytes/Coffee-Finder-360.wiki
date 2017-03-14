@@ -58,8 +58,8 @@ Update: [Update Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/
 Test data object: [boogy_update.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/review_ex_update.json)
 
 
-Delete: [IN Progress]
-
+Delete: [Delete Test Script](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/delete_review.sh)
+Test data object: [boogy_update.json](https://github.com/NomBytes/Coffee-Finder-360/blob/master/src/scripts/review_ex_delete.json)
 
 ##Pivotal Tracker Project Management
 
@@ -79,25 +79,25 @@ Endpoint: /api/shops
 
 Format:JSON
 
-{
+    {
 
- name: string
+     name: string
 
- city: string
+     city: string
 
- state: string
+     state: string
 
- zip: long
+     zip: long
 
- phone: long
+     phone: long
 
- openTime: int (0-2400)
+     openTime: int (0-2400)
 
- closeTime: int (0-2400)
+     closeTime: int (0-2400)
 
- description: string
+     description: string
 
-}
+    }
 
 
 ##Meeting Minutes
@@ -119,5 +119,7 @@ Updated Pivotal Tracker with progress
 Went over how to use different services
 Split Model class
 
-
-
+##Fourth Meeting
+3 hours- Finished api and html pages
+Functionality of CRUD Operations complete on User, Shop, and Review Classes in pages
+Tested CRUD operations in all 3 classes
